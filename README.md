@@ -37,8 +37,13 @@ The MEDIFLY concept combines an unmanned aerial vehicle with a dedicated payload
 
 ## 📷 Project Gallery
 
-Project photographs and documentation are available in this repository.
+<p align="center">
+<img src="med%20done%20output%20.jpeg" width="700" alt="MEDIFLY Medical Drone Project"/>
+</p>
 
+## 📄 Project Poster
+
+📥 [View Project Poster (PDF)](poster%20med%20drone.pdf)
 ## 📄 Project Poster
 
 The project poster is included in the repository for a visual overview of the concept, design and implementation.
